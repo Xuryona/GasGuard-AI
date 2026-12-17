@@ -1,0 +1,10 @@
+firmware/gasguard/secrets.h
+
+# Arduino / PlatformIO
+build/
+.pio/
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
